@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="ISO-8859-1">
+<title>Search Book</title>
+</head>
+<body bgcolor="lightblue">
+<form action="/fetchbook" method="get">
+  <div class="container">
+	<table>
+	<thead>
+	<tr>
+	
+	<th> Book_ID </th>
+	<th> Book_Name </th>
+	<th>Author_Name</th>
+	<th>Quantity</th>
+	
+	</tr>
+	</thead>
+	
+	<tbody>
+	<tr th:each="b:${book}">
+		<td th:text="${b.id}"></td>
+		<td th:text="${b.name}"></td>
+		<td th:text="${b.author}"></td>
+		<td th:text="${b.quantity}"></td>
+	</tr>
+	</tbody>
+	
+	</table>
+</div>
+</form>
+</body>
+</html>

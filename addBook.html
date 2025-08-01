@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="ISO-8859-1">
+<title>Add Book</title>
+</head>
+<body bgcolor="lightgreen">
+<form action="/doaddbook" method="post">
+  <div class="container">
+    <h1>Add Book</h1>
+    <p>Please Add Book Using This Form</p>
+    <hr>
+    <label for="name"><b>Name</b></label>
+    <input type="text" placeholder="Enter Book Name" name="name" id="name" required>
+	<br>
+	<br>
+	
+    <label for="author"><b>Author</b></label>
+    <input type="text" placeholder="Enter Author Name" name="author" id="author" required>
+    <br>
+    <br>
+    
+    <label for="quantity"><b>Quantity</b></label>
+    <input type="number" placeholder="Enter the Quantity " name="quantity" id="quantity" required>
+    <br>
+    <br>
+    
+	
+	<br>
+    <button type="submit" class="addbookbtn">Add Book</button>
+  </div>
+
+  <div class="container login">
+    <p>Not an Admin? Return to <a href="/login">Login</a> Page.</p>
+  </div>
+</form>
+</body>
+</html>

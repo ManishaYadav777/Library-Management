@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="ISO-8859-1">
+<title>Registration Form</title>
+</head>
+<body bgcolor="lightblue">
+<form action="/doregister" method="post">
+  <div class="container">
+    <h1>Register</h1>
+    <p>Please fill in this form to create an account.</p>
+    <hr>
+    <label for="name"><b>Name</b></label>
+    <input type="text" placeholder="Enter Your Name" name="name" id="name" required>
+	<br>
+	<br>
+	
+    <label for="email"><b>Email</b></label>
+    <input type="text" placeholder="Enter Email" name="email" id="email" required>
+    <br>
+    <br>
+    
+    <label for="role"><b>Role</b></label>
+    <INPUT TYPE="Radio" Name="role" Value="Admin" required>Admin
+	<INPUT TYPE="Radio" Name="role" Value="User" required>User
+    <br>
+    <br>
+    
+    <label for="telephone"><b>Telephone</b></label>
+    <input type="text" placeholder="Enter Your Telephone Number" name="telephone" id="telephone" required>
+	<br>
+	<br>
+	
+    <label for="password"><b>Password</b></label>
+    <input type="password" placeholder="Enter Password" name="password" id="password" required>
+	<br>
+	<br>
+
+    <button type="submit" class="registerbtn">Register</button>
+  </div>
+
+  <div class="container login">
+    <p>Already have an account? <a href="/login">Login</a>.</p>
+  </div>
+</form>
+</body>
+</html>
